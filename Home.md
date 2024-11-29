@@ -1,1 +1,0 @@
-This is home page for full guide for CLIGame

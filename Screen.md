@@ -1,0 +1,1 @@
+To output a screen, you need to create `Screen` object. Like this:
