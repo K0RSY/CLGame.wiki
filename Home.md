@@ -1,1 +1,1 @@
-Welcome to the CLIGame wiki!
+This is home page for full guide for CLIGame
