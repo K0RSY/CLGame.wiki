@@ -1,5 +1,4 @@
-This module is on PyPI
-You can install it
+You can install it by ...
 And import it in your project:
 ```py
 import CLIGame
