@@ -1,3 +1,4 @@
+## Installing
 You can install CLGame by clonning repo:
 ```bash
 git clone https://github.com/K0RSY/CLGame.git
@@ -7,6 +8,7 @@ Then you have to unzip it into a folder, go into it and run:
 python setup.py install
 ```
 
+## Importing
 To import it in your project:
 ```py
 import CLGame
