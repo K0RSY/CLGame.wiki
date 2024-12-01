@@ -1,5 +1,5 @@
 ## Installing
-You can install CLGame by downloading source code or clonning repo:
+You can install CLGame by downloading the source code or by clonning the repo:
 ```bash
 git clone https://github.com/K0RSY/CLGame.git
 ```
